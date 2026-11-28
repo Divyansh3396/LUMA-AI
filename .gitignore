@@ -1,0 +1,60 @@
+﻿# Python environments
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.pyc
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Node dependencies
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# AI models and downloads
+models/
+ComfyUI/
+*.gguf
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+
+# Training downloads
+wakeword/training/downloads/
+
+# Temporary files
+*.log
+*.tmp
+*.zip
+*.mp3
+*.exe
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Wake-word training datasets and generated models
+wakeword/training/audioset_16k/
+wakeword/training/piper-sample-generator/impulses/
+wakeword/training/piper-sample-generator/models/
+wakeword/training/**/*.wav
+wakeword/training/**/*.onnx
+
+# Large trained models
+*.onnx
+
+# Wake-word training datasets and generated models
+wakeword/training/audioset_16k/
+wakeword/training/piper-sample-generator/impulses/
+wakeword/training/piper-sample-generator/models/
+wakeword/training/**/*.wav
+wakeword/training/**/*.onnx
+
+# Large trained models
+*.onnx

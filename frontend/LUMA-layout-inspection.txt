@@ -1,0 +1,93 @@
+
+  src\App.jsx:1194:  return (
+> src\App.jsx:1195:    <main className="luma-app">
+  src\App.jsx:1196:
+  src\App.jsx:1197:      <div className="ambient" />
+  src\App.jsx:1205:        <button
+> src\App.jsx:1206:          className={`tools-toggle ${
+  src\App.jsx:1207:            toolsOpen ? "active" : ""
+  src\App.jsx:1208:          }`}
+  src\App.jsx:1250:        {toolsOpen && (
+> src\App.jsx:1251:          <div className="tools-menu">
+  src\App.jsx:1252:
+> src\App.jsx:1253:            <div className="tools-menu-title">
+  src\App.jsx:1254:              LUMA TOOLS
+  src\App.jsx:1255:            </div>
+  src\App.jsx:1332:
+> src\App.jsx:1333:            <div className="tools-menu-section">
+> src\App.jsx:1334:              <div className="tools-menu-section-title">AI AGENTS</div>
+  src\App.jsx:1335:              <button className="agent-tool-button" onClick={() => showTool("browser")} disabled={busy || listening}><span className="tool-label">BROWSER RESEARCH</span><span 
+className="agent-tool-badge">12</span></button>
+  src\App.jsx:1336:              <button className="agent-tool-button" onClick={() => showTool("coding")} disabled={busy || listening}><span className="tool-label">CODING ASSISTANT</span><span 
+className="agent-tool-badge">13</span></button>
+  src\App.jsx:1340:            </div>
+> src\App.jsx:1341:            <div className="tools-menu-section">
+> src\App.jsx:1342:              <div className="tools-menu-section-title">SYSTEM & MEMORY</div>
+  src\App.jsx:1343:              <button className="agent-tool-button" onClick={() => showTool("windows")} disabled={busy || listening}><span className="tool-label">WINDOWS AUTOMATION</span><span 
+className="agent-tool-badge">5/16</span></button>
+> src\App.jsx:1344:              <button className="agent-tool-button" onClick={() => { setToolsOpen(false); showTool("memory"); loadMemory(); }} disabled={busy || listening}><span className="tool-label">PERSISTENT 
+MEMORY</span><span className="agent-tool-badge">14</span></button>
+> src\App.jsx:1345:              <button className="agent-tool-button" onClick={() => { setToolsOpen(false); showTool("status"); loadStageStatus(); }} disabled={busy || listening}><span className="tool-label">SYSTEM / 
+STAGE STATUS</span><span className="agent-tool-badge">STATUS</span></button>
+  src\App.jsx:1346:            </div>
+  src\App.jsx:1347:          </div>
+  src\App.jsx:1350:        {activeTool && (
+> src\App.jsx:1351:          <section className="agent-tool-panel" style={{ position: "absolute", zIndex: 60, top: "90px", right: toolsOpen ? "260px" : "24px" }}>
+> src\App.jsx:1352:            <button type="button" className="agent-tool-submit" style={{ float: "right", minHeight: "30px", padding: "5px 10px" }} onClick={() => { setActiveTool(""); setToolOutput(""); 
+setToolStatus(""); }}>CLOSE</button>
+  src\App.jsx:1353:            <h2>{({ browser: "BROWSER RESEARCH", coding: "CODING ASSISTANT", tutor: "AI TUTOR & MATH", document: "DOCUMENT ANALYSIS", router: "MULTI-AGENT ROUTER", windows: "WINDOWS AUTOMATION", 
+memory: "PERSISTENT MEMORY", status: "SYSTEM STATUS" })[activeTool]}</h2>
+  src\App.jsx:1354:            {activeTool === "browser" && <form className="agent-tool-form" onSubmit={e => { e.preventDefault(); runBrowserAgent(); }}>
+  src\App.jsx:1383:            {activeTool === "windows" && <form className="agent-tool-form" onSubmit={e => { e.preventDefault(); runWindowsAction(); }}>
+> src\App.jsx:1384:              <div className="agent-tool-warning">Only allowlisted, non-destructive actions are available here. Shutdown, restart, deletion and arbitrary shell commands are not supported by this 
+panel.</div>
+  src\App.jsx:1385:              <select value={windowsAction} onChange={e => setWindowsAction(e.target.value)}><option value="volume_up">Volume up</option><option value="volume_down">Volume down</option><option 
+value="volume_mute">Mute/unmute volume</option><option value="screenshot">Take screenshot</option><option value="open_app">Open application</option><option value="open_folder">Open common folder</option></select>
+  src\App.jsx:1386:              {["open_app", "open_folder"].includes(windowsAction) && <input value={windowsTarget} onChange={e => setWindowsTarget(e.target.value)} placeholder={windowsAction === "open_app" ? 
+"Application, e.g. notepad" : "Folder, e.g. documents"} required />}
+> src\App.jsx:1387:              <label className="agent-tool-warning"><input type="checkbox" checked={windowsConfirmed} onChange={e => setWindowsConfirmed(e.target.checked)} /> I reviewed and confirm this 
+action.</label>
+  src\App.jsx:1388:              <button className="agent-tool-submit agent-tool-confirm" disabled={toolBusy || !windowsConfirmed}>RUN CONFIRMED ACTION</button>
+  src\App.jsx:1389:            </form>}
+  src\App.jsx:1390:            {activeTool === "memory" && <div className="agent-tool-form"><p>Inspect or clear LUMA's current conversation memory.</p><div style={{ display: "flex", gap: "8px", flexWrap: "wrap" 
+}}><button className="agent-tool-submit" type="button" disabled={toolBusy} onClick={loadMemory}>REFRESH MEMORY</button><button className="agent-tool-submit agent-tool-confirm" type="button" disabled={toolBusy} 
+onClick={clearMemory}>CLEAR MEMORY</button></div></div>}
+> src\App.jsx:1391:            {activeTool === "status" && <div className="agent-tool-form"><p>Backend feature readiness and Windows resource status.</p><button className="agent-tool-submit" type="button" 
+disabled={toolBusy} onClick={loadStageStatus}>REFRESH STATUS</button></div>}
+> src\App.jsx:1392:            {toolStatus && <div className="agent-tool-status" style={{ marginTop: "12px" }}>{toolStatus}</div>}
+  src\App.jsx:1393:            {toolOutput && <pre className="agent-tool-output">{toolOutput}</pre>}
+  src\App.jsx:1394:          </section>
+  src\App.jsx:1400:
+> src\App.jsx:1401:        <div className={`face-wrap ${speaking ? "is-speaking" : ""} ${listening ? "is-listening" : ""} ${thinking ? "is-thinking" : ""}`}>
+  src\App.jsx:1402:
+> src\App.jsx:1403:          <div className="face-glow" />
+  src\App.jsx:1404:
+  src\App.jsx:1405:          <img
+> src\App.jsx:1406:            className="luma-face"
+  src\App.jsx:1407:            src="/luma-face.png"
+  src\App.jsx:1408:            alt="LUMA AI"
+  src\App.jsx:1417:
+> src\App.jsx:1418:        <section className="response-card">
+  src\App.jsx:1419:
+> src\App.jsx:1420:          <div className="response-title">
+  src\App.jsx:1421:
+  src\App.jsx:1422:            <span className="dot" />
+  src\App.jsx:1434:
+> src\App.jsx:1435:          <div className="response-text">
+  src\App.jsx:1436:            {response}
+  src\App.jsx:1437:          </div>
+  src\App.jsx:1449:        <div
+> src\App.jsx:1450:          className={`ready-status ${
+  src\App.jsx:1451:            visionBusy
+  src\App.jsx:1452:              ? "vision-status"
+  src\App.jsx:1477:
+> src\App.jsx:1478:        <section className="command-bar">
+  src\App.jsx:1479:
+  src\App.jsx:1480:          {/* MICROPHONE */}
+  src\App.jsx:1496:
+> src\App.jsx:1497:          <div className="input-shell">
+  src\App.jsx:1498:
+  src\App.jsx:1499:            <input
+
+
+

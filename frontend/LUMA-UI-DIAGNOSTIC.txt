@@ -1,0 +1,326 @@
+=== LUMA UI DIAGNOSTIC ===
+
+=== FACE AND RESPONSE JSX ===
+
+  src\App.jsx:1398:            LUMA FACE
+  src\App.jsx:1399:            ===================================================== */}
+  src\App.jsx:1400:
+> src\App.jsx:1401:        <div className={`face-wrap ${speaking ? "is-speaking" : ""} ${listening ? "is-listening" : ""} ${thinking ? "is-thinking" : ""}`}>
+  src\App.jsx:1402:
+> src\App.jsx:1403:          <div className="face-glow" />
+  src\App.jsx:1404:
+  src\App.jsx:1405:          <img
+> src\App.jsx:1406:            className="luma-face"
+> src\App.jsx:1407:            src="/luma-face.png"
+  src\App.jsx:1408:            alt="LUMA AI"
+  src\App.jsx:1409:            draggable="false"
+  src\App.jsx:1410:          />
+  src\App.jsx:1411:
+  src\App.jsx:1412:        </div>
+  src\App.jsx:1415:            RESPONSE CARD
+  src\App.jsx:1416:            ===================================================== */}
+  src\App.jsx:1417:
+> src\App.jsx:1418:        <section className="response-card">
+  src\App.jsx:1419:
+> src\App.jsx:1420:          <div className="response-title">
+  src\App.jsx:1421:
+  src\App.jsx:1422:            <span className="dot" />
+  src\App.jsx:1423:
+  src\App.jsx:1424:            LUMA
+  src\App.jsx:1425:
+  src\App.jsx:1432:
+  src\App.jsx:1433:          </div>
+  src\App.jsx:1434:
+> src\App.jsx:1435:          <div className="response-text">
+  src\App.jsx:1436:            {response}
+  src\App.jsx:1437:          </div>
+  src\App.jsx:1438:
+  src\App.jsx:1439:          <div className="wave">
+  src\App.jsx:1440:            <Icon type="wave" />
+
+
+
+
+=== MAIN CSS LAYOUT ===
+
+  src\App.css:89:   ========================================================= */
+  src\App.css:90:
+> src\App.css:91:.face-wrap {
+  src\App.css:92:  position: absolute;
+  src\App.css:93:  z-index: 1;
+  src\App.css:94:
+  src\App.css:95:  left: 50%;
+  src\App.css:96:  top: 0;
+  src\App.css:109:}
+  src\App.css:110:
+> src\App.css:111:.face-glow {
+  src\App.css:112:  position: absolute;
+  src\App.css:113:
+  src\App.css:114:  width: 72%;
+  src\App.css:115:  height: 72%;
+  src\App.css:116:
+  src\App.css:126:}
+  src\App.css:127:
+> src\App.css:128:.luma-face {
+  src\App.css:129:  position: relative;
+  src\App.css:130:
+  src\App.css:131:  width: 100%;
+  src\App.css:132:  height: 100%;
+  src\App.css:133:
+  src\App.css:291:  transform-origin: top right;
+  src\App.css:292:
+> src\App.css:293:  animation: toolsMenuOpen 0.18s ease-out;
+  src\App.css:294:}
+  src\App.css:295:
+  src\App.css:296:@keyframes toolsMenuOpen {
+  src\App.css:297:  from {
+  src\App.css:298:    opacity: 0;
+  src\App.css:542:   ========================================================= */
+  src\App.css:543:
+> src\App.css:544:.response-card {
+  src\App.css:545:  position: absolute;
+  src\App.css:546:
+  src\App.css:547:  z-index: 5;
+  src\App.css:548:
+  src\App.css:549:  left: 17.5%;
+  src\App.css:575:}
+  src\App.css:576:
+> src\App.css:577:.response-title {
+  src\App.css:578:  display: flex;
+  src\App.css:579:  align-items: center;
+  src\App.css:580:
+  src\App.css:581:  gap: 10px;
+  src\App.css:582:
+  src\App.css:591:}
+  src\App.css:592:
+> src\App.css:593:.response-title .dot {
+  src\App.css:594:  width: 9px;
+  src\App.css:595:  height: 9px;
+  src\App.css:596:
+  src\App.css:597:  flex: 0 0 9px;
+  src\App.css:598:
+  src\App.css:606:}
+  src\App.css:607:
+> src\App.css:608:.response-text {
+  src\App.css:609:  margin-top: 28px;
+  src\App.css:610:
+  src\App.css:611:  min-height: 90px;
+  src\App.css:612:
+  src\App.css:613:  color: #dff8ff;
+  src\App.css:1055:@media (max-width: 1150px) {
+  src\App.css:1056:
+> src\App.css:1057:  .response-card {
+  src\App.css:1058:    width: 330px;
+  src\App.css:1059:  }
+  src\App.css:1060:
+  src\App.css:1061:  .command-bar {
+  src\App.css:1062:    left: 5%;
+  src\App.css:1088:@media (max-height: 760px) {
+  src\App.css:1089:
+> src\App.css:1090:  .face-wrap {
+  src\App.css:1091:    height: 65vh;
+  src\App.css:1092:  }
+  src\App.css:1093:
+> src\App.css:1094:  .response-card {
+  src\App.css:1095:    top: 19%;
+  src\App.css:1096:    min-height: 190px;
+  src\App.css:1097:  }
+  src\App.css:1098:
+  src\App.css:1099:  .command-bar {
+  src\App.css:1145:  }
+  src\App.css:1146:
+> src\App.css:1147:  .response-card {
+  src\App.css:1148:    width: 290px;
+  src\App.css:1149:
+  src\App.css:1150:    padding: 22px;
+  src\App.css:1151:  }
+  src\App.css:1152:
+  src\App.css:1544:
+  src\App.css:1545:/* Smooth idle movement */
+> src\App.css:1546:.face-wrap {
+  src\App.css:1547:  transform-origin: center center;
+> src\App.css:1548:  animation: luma-idle-float 5s ease-in-out infinite;
+  src\App.css:1549:  will-change: transform;
+  src\App.css:1550:}
+  src\App.css:1551:
+  src\App.css:1552:/* Original face image: subtle breathing effect */
+> src\App.css:1553:.luma-face {
+> src\App.css:1554:  animation: luma-face-breathe 4s ease-in-out infinite;
+  src\App.css:1555:  transform-origin: center center;
+  src\App.css:1556:  backface-visibility: hidden;
+  src\App.css:1557:}
+  src\App.css:1558:
+  src\App.css:1559:/* Soft, living blue energy around LUMA */
+> src\App.css:1560:.face-glow {
+> src\App.css:1561:  animation: luma-glow-idle 4s ease-in-out infinite;
+  src\App.css:1562:  will-change: opacity, transform;
+  src\App.css:1563:}
+  src\App.css:1564:
+  src\App.css:1565:/* SPEAKING: react to the existing voice playback state */
+> src\App.css:1566:.face-wrap.is-speaking {
+> src\App.css:1567:  animation: luma-speaking-float 1.8s ease-in-out infinite;
+  src\App.css:1568:}
+  src\App.css:1569:
+> src\App.css:1570:.face-wrap.is-speaking .luma-face {
+> src\App.css:1571:  animation: luma-speaking-face 0.85s ease-in-out infinite;
+  src\App.css:1572:}
+  src\App.css:1573:
+> src\App.css:1574:.face-wrap.is-speaking .face-glow {
+> src\App.css:1575:  animation: luma-glow-speaking 0.8s ease-in-out infinite;
+  src\App.css:1576:}
+  src\App.css:1577:
+  src\App.css:1578:/* LISTENING: calm, focused blue pulse */
+> src\App.css:1579:.face-wrap.is-listening {
+> src\App.css:1580:  animation: luma-listening-float 2.8s ease-in-out infinite;
+  src\App.css:1581:}
+  src\App.css:1582:
+> src\App.css:1583:.face-wrap.is-listening .face-glow {
+> src\App.css:1584:  animation: luma-glow-listening 1.5s ease-in-out infinite;
+  src\App.css:1585:}
+  src\App.css:1586:
+  src\App.css:1587:/* THINKING: slow, thoughtful glow */
+> src\App.css:1588:.face-wrap.is-thinking .face-glow {
+> src\App.css:1589:  animation: luma-glow-thinking 2s ease-in-out infinite;
+  src\App.css:1590:}
+  src\App.css:1591:
+  src\App.css:1592:/* Animation definitions */
+  src\App.css:1593:@keyframes luma-idle-float {
+  src\App.css:1594:  0%, 100% {
+  src\App.css:1600:}
+  src\App.css:1601:
+> src\App.css:1602:@keyframes luma-face-breathe {
+  src\App.css:1603:  0%, 100% {
+  src\App.css:1604:    filter: drop-shadow(0 0 25px rgba(0, 130, 255, 0.18));
+  src\App.css:1605:  }
+  src\App.css:1606:  50% {
+  src\App.css:1607:    filter: drop-shadow(0 0 34px rgba(0, 160, 255, 0.30));
+  src\App.css:1682:/* Respect the user's reduced-motion accessibility setting */
+  src\App.css:1683:@media (prefers-reduced-motion: reduce) {
+> src\App.css:1684:  .face-wrap,
+> src\App.css:1685:  .luma-face,
+> src\App.css:1686:  .face-glow,
+> src\App.css:1687:  .face-wrap.is-speaking,
+> src\App.css:1688:  .face-wrap.is-speaking .luma-face,
+> src\App.css:1689:  .face-wrap.is-speaking .face-glow,
+> src\App.css:1690:  .face-wrap.is-listening,
+> src\App.css:1691:  .face-wrap.is-listening .face-glow,
+> src\App.css:1692:  .face-wrap.is-thinking .face-glow {
+> src\App.css:1693:    animation: none !important;
+  src\App.css:1694:  }
+  src\App.css:1695:}
+
+
+
+
+=== GLOBAL CSS ===
+:root {
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #fff;
+  --border: #e5e4e7;
+  --code-bg: #f4f3ec;
+  --accent: #aa3bff;
+  --accent-bg: rgba(170, 59, 255, 0.1);
+  --accent-border: rgba(170, 59, 255, 0.5);
+  --social-bg: rgba(244, 243, 236, 0.5);
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #9ca3af;
+    --text-h: #f3f4f6;
+    --bg: #16171d;
+    --border: #2e303a;
+    --code-bg: #1f2028;
+    --accent: #c084fc;
+    --accent-bg: rgba(192, 132, 252, 0.15);
+    --accent-border: rgba(192, 132, 252, 0.5);
+    --social-bg: rgba(47, 48, 58, 0.5);
+    --shadow:
+      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+  }
+
+  #social .button-icon {
+    filter: invert(1) brightness(2);
+  }
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  width: 1126px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  border-inline: 1px solid var(--border);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}

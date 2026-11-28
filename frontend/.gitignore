@@ -1,0 +1,46 @@
+# Python environments
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.pyc
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Node dependencies
+node_modules/
+dist/
+build/
+
+# AI models
+models/
+ComfyUI/
+*.gguf
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+
+# Wakeword training downloads
+wakeword/training/downloads/
+
+# Temporary and downloaded files
+*.log
+*.zip
+*.exe
+*.mp3
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+# Backup files
+*.backup
+*.backup_*
+*.bak
+*.before-*
+*.failed-build-*
+.wget-hsts
