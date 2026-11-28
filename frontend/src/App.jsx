@@ -1628,7 +1628,7 @@ return (
 
           <img
             className="luma-face"
-            src="/luma-face.png"
+           src={`${import.meta.env.BASE_URL}luma-face.png`}
             alt="LUMA AI"
             draggable="false"
           />
